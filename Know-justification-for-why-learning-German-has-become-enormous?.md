@@ -47,6 +47,8 @@ German is a West Germanic language of the Indo-European language family, broadly
 
 
 [German language Classes in Pune](https://www.sevenmentor.com/german-language-classes-in-pune.php)
+
 [German language Course in Pune](https://www.sevenmentor.com/german-language-classes-in-pune.php)
+
 [German language Training in Pune](https://www.sevenmentor.com/german-language-classes-in-pune.php)
 
